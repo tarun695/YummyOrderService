@@ -1,5 +1,5 @@
-# Foodify 🍔  
-A modern food ordering platform inspired by Swiggy — enabling users to explore restaurants, browse menus, place real-time orders, and enjoy seamless delivery experiences.
+# Yummy Order Service 🍔  
+A modern food ordering platform inspired by Swiggy — enabling users to explore restaurants, browse menus, place orders, and track deliveries seamlessly in real time.
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
@@ -10,49 +10,76 @@ A modern food ordering platform inspired by Swiggy — enabling users to explore
 1. [About](#about)
 2. [Features](#features)
 3. [Installation](#installation)
-4. [Usage](#usage)
-5. [Screenshots](#screenshots)
-6. [Technologies Used](#technologies-used)
+4. [Technologies Used](#technologies-used)
+
 
 ---
 
 ## About  
-**Foodify** is a full-stack food delivery application that connects users with restaurants, allowing real-time order placement, live tracking, and secure payments.  
-It provides a scalable architecture for customers, restaurant owners, and delivery partners.
+**Yummy Order Service** is a full-stack food delivery application built with **React** and **Flask**.  
+It provides an end-to-end food ordering experience — from browsing restaurants to real-time order tracking — with a lightweight and efficient **SQLite** database on the backend.  
+The platform is designed to be scalable, responsive, and developer-friendly.
 
 ---
 
 ## Features  
-- 🍕 **User Panel:**  
-  - Browse restaurants and filter by cuisine, rating, or offers.  
-  - Add items to cart and place secure online orders.  
-  - Track real-time order status and delivery updates.  
 
-- 🏪 **Restaurant Dashboard:**  
+- 🍽️ **User Panel**  
+  - Browse restaurants and menus with live filtering.  
+  - Add food items to cart and place orders instantly.  
+  - Track order status and estimated delivery time.  
+
+- 🏪 **Restaurant Dashboard**  
   - Manage menu items, prices, and availability.  
-  - Track incoming orders and update delivery status.  
-  - View analytics like total sales and active customers.  
+  - Accept and update order statuses in real time.  
+  - View total sales and daily performance.  
 
-- 🚴‍♂️ **Admin Panel:**  
+- 🔧 **Admin Panel**  
   - Manage users, restaurants, and delivery partners.  
-  - Monitor platform analytics and handle customer queries.  
-  - Approve restaurant onboarding requests.  
+  - Oversee platform analytics and resolve support tickets.  
+  - Approve new restaurant registrations.  
 
-- 💳 **Additional Features:**  
-  - Real-time order updates using **WebSockets**.  
-  - Integrated payment gateway (e.g., **Razorpay / Stripe**).  
-  - Responsive design for web and mobile.  
+- ⚡ **Additional Highlights**  
+  - API responses optimized with server-side caching in Flask.  
+  - Responsive design using **Tailwind CSS** for mobile and web.  
+  - Modular architecture separating user, admin, and restaurant services.  
 
 ---
 
 ## Installation  
 
-1. Clone the repository:
+### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/yourusername/Foodify.git
-cd Foodify
+git clone https://github.com/tarun695/YummyOrderService
+cd YummyOrderService
 npm install
 npm run dev
+
+``` 
+
+---
+
+## Technologies Used
+
+**Frontend:**
+- React
+- Tailwind CSS
+- React Router
+- Redux
+- Daisy UI
+
+**Backend:**
+- Flask
+- Flask-CORS
+- Flask-JWT-Extended (for authentication)
+- SQLite (lightweight relational database)
+
+**Authentication & Security:**
+- JWT (JSON Web Tokens)
+- bcrypt for password hashing
+
+
+  
 
 
 
